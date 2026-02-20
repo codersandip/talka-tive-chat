@@ -1,0 +1,143 @@
+# ============================================================
+#  Talk-A-Tive — Root .gitignore
+#  Covers: Node.js, React/Vite, OS, Docker, IDE, Uploads
+# ============================================================
+
+
+# ───────────────────────────────────────────
+# 📦 Dependencies
+# ───────────────────────────────────────────
+node_modules/
+client/node_modules/
+server/node_modules/
+jspm_packages/
+
+
+# ───────────────────────────────────────────
+# 🔐 Environment Variables  ← NEVER commit these
+# ───────────────────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+client/.env
+client/.env.local
+client/.env.production
+server/.env
+server/.env.local
+server/.env.production
+
+
+# ───────────────────────────────────────────
+# 🏗️ Build Output
+# ───────────────────────────────────────────
+dist/
+dist-ssr/
+client/dist/
+build/
+build/Release/
+
+
+# ───────────────────────────────────────────
+# 📁 Uploaded Files  ← user content, not source code
+# ───────────────────────────────────────────
+server/uploads/*
+!server/uploads/.gitkeep
+
+
+# ───────────────────────────────────────────
+# 📋 Logs
+# ───────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+
+# ───────────────────────────────────────────
+# 🧪 Testing & Coverage
+# ───────────────────────────────────────────
+coverage/
+.nyc_output/
+lib-cov/
+
+
+# ───────────────────────────────────────────
+# ⚡ Cache & Temp Files
+# ───────────────────────────────────────────
+.cache/
+.parcel-cache/
+.npm/
+.eslintcache
+.stylelintcache
+.node_repl_history
+*.tgz
+.yarn-integrity
+.fusebox/
+.dynamodb/
+
+
+# ───────────────────────────────────────────
+# 🛠️ IDE & Editor
+# ───────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+
+# ───────────────────────────────────────────
+# 🖥️ Operating System
+# ───────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+
+# ───────────────────────────────────────────
+# 🐳 Docker
+# ───────────────────────────────────────────
+.dockerignore
+
+
+# ───────────────────────────────────────────
+# ⚡ Vite Specific
+# ───────────────────────────────────────────
+*.local
+.vite/
+
+
+# ───────────────────────────────────────────
+# 🔒 Misc
+# ───────────────────────────────────────────
+.lock-wscript
+typings/
+.grunt/
+bower_components/
+.serverless/
+.next/
+.nuxt/
+.vuepress/dist

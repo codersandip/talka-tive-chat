@@ -1,0 +1,14 @@
+{
+  "name": "chat-app-root",
+  "version": "1.0.0",
+  "description": "WhatsApp Clone Root",
+  "main": "index.js",
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  }
+}
